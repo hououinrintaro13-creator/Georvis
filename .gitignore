@@ -1,8 +1,7 @@
 ﻿venv/
 __pycache__/
-*.pt
+build/
+dist/
+*.spec
 *.pth
-
-gpt2/
-
-georvis_sft.pth
+*.exe
