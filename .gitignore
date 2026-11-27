@@ -4,3 +4,5 @@ __pycache__/
 *.pth
 
 gpt2/
+
+georvis_sft.pth
